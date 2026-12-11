@@ -1,0 +1,23 @@
+const maxInterns = 10
+const requiredHours = 300
+const nearHoursDone = (requiredHours * 3)/4
+const shiftHours = 8
+
+//arrays
+array internIds [maxInterns]
+array internHours [maxInterns]
+array internRating [maxInterns]
+
+total records = 0
+choice = 0 //for menu
+
+DO
+	DISPLAY menu (1:add, 2:display, 3:search, 4:update, 5:summary, 6:sort, 7:exit)
+	INPUT choice
+
+	IF input failed (not number)
+	THEN 
+	CLEAR input error
+	SET choice = 0
+	END IF
+	
