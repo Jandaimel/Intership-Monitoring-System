@@ -20,7 +20,7 @@ int main()
 
     do {
         cout << "\n ============================================================ \n";
-        cout << "             INTERNSHIP MONITORING SYSTEM (ver1.0)\n";
+        cout << "             INTERNSHIP MONITORING SYSTEM (ver1.1)\n";
         cout << " ============================================================ \n";
         cout << "1.) Add Intern Records \n";
         cout << "2.) Display All Stored Records \n";
@@ -33,6 +33,19 @@ int main()
         cin >> choice ;
         cout << endl ;
 
+        // For invalid Input on the Menu Updated v1.1
+        if (choice >= 0)
+            cout << "Invalid Input Please Try Again";
+            cin.clear();
+            choice = 0 ;
+            cout << endl ;
+
+        // Adding intern records v1.1 update
+        if (choice == 1){
+            int addCount = 0 ;
+            int availableSpace = maxInterns - totalRecords;
+            //test cout << availableSpace ;
+        }
     } while (choice != 7);
 
 

@@ -20,4 +20,11 @@ DO
 	CLEAR input error
 	SET choice = 0
 	END IF
+
+	IF choice == 1 THEN
+		SET availableSpace = maxInterns - Total Records
+		IF availableSpace <= 0 THEN display "storage full"
+		END IF
+END DO 
+WHILE (choice != 7)
 	
